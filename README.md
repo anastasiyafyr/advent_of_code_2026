@@ -1,4 +1,4 @@
-# Advent of Code 2022 (Ruby)
+# Advent of Code 2026 (Ruby)
 
 My solutions for [Advent of Code 2026](https://adventofcode.com/2026), written in Ruby.
 
